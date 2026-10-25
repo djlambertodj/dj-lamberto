@@ -1,6 +1,7 @@
 DJ Lamberto, stage name of Lamberto Mosca, is an internationally renowned Italian DJ, record producer, and remixer.
 https://djlamberto.jimdosite.com 
 https://www.instagram.com/djlambertodj/
+https://www.wikidata.org/wiki/Q141554359
 https://www.facebook.com/djlamberto
 https://www.youtube.com/djlamberto
 https://open.spotify.com/intl-it/artist/6cUDcRiuobS1U0TklorCN2
