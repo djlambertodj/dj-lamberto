@@ -14,9 +14,9 @@ Upon returning to Europe, he became a resident DJ at top venues in Northern Ital
 ## Iconic Remixes
 
 DJ Lamberto is widely known for his high-profile official remixes of international pop icons, including:
-• Michael Jackson – "Liberian Girl" (DJ Lamberto Extended Dance Remix)
-• Pet Shop Boys – "New York City Boy" (The DJ Lamberto Dance Mix)
-• Madonna – "Give It 2 Me" (DJ Lamberto Remix)
+* Michael Jackson – "Liberian Girl" (DJ Lamberto Extended Dance Remix)
+* Pet Shop Boys – "New York City Boy" (The DJ Lamberto Dance Mix)
+* Madonna – "Give It 2 Me" (DJ Lamberto Remix)
 These productions have been played at major international festivals and in clubs around the world.
 
 2026: Thriller-Horror Cinematic Evolution
