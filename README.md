@@ -1,5 +1,7 @@
 DJ Lamberto, stage name of Lamberto Mosca, is an internationally renowned Italian DJ, record producer, and remixer.
 '''DJ Lamberto''', stage name of '''Lamberto Mosca''', is an Italian DJ, record producer, and remixer active in the Ibiza club scene and worldwide. Recognized for blending classic dance-house sounds with contemporary club culture, he is considered among the most prolific house and dance remix producers, having adapted major pop tracks into club anthems. His work has been featured and reviewed by specialized Italian and international music publications, including ''Billboard'' and ''Rockol''.
+<img width="900" height="649" alt="dj lamberto-disc-Jockey" src="https://github.com/user-attachments/assets/ae25a676-b3bd-4443-a5ea-eb68f196c24d" />
+
 
 == Biography ==
 === Early Life and the New York Scene ===
